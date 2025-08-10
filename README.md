@@ -1,5 +1,4 @@
 # Python_Assignment_Wk2
-# List.py
 
 This file shows basic Python list operations:
 - Adding and inserting items
